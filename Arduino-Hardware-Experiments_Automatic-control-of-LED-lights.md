@@ -1,5 +1,5 @@
 [自动控制路灯](https://www.oursparkspace.cn/wp-content/uploads/2016/10/400px-1-01.png)
-`int a =400;        //AD转换后的亮度值，0最亮，1023最暗
+int a =400;        //AD转换后的亮度值，0最亮，1023最暗
 void setup ()
 {
     Serial.begin(115200); //设置串口波特率
@@ -15,4 +15,3 @@ void loop()
         digitalWrite(7,LOW);
    delay(200);            //防止串口写入速度过快
 }
-`
