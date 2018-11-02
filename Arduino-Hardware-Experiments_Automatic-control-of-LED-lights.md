@@ -1,4 +1,4 @@
-![自动控制路灯](https://www.oursparkspace.cn/wp-content/uploads/2016/10/400px-1-01.png)
+[自动控制路灯](https://www.oursparkspace.cn/wp-content/uploads/2016/10/400px-1-01.png)
 `int a =400;        //AD转换后的亮度值，0最亮，1023最暗
 void setup ()
 {
